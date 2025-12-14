@@ -1,0 +1,141 @@
+/* Global */
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #e5e7eb;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Title */
+h2 {
+  margin-bottom: 30px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Avatar container */
+.avatar {
+  width: 220px;
+  height: 220px;
+  background: radial-gradient(circle at top, #38bdf8, #0ea5e9);
+  border-radius: 50%;
+  position: relative;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Eyes */
+.eyes {
+  display: flex;
+  justify-content: space-between;
+  width: 90px;
+  margin: 65px auto 0;
+}
+
+.eye {
+  width: 18px;
+  height: 18px;
+  background: #0f172a;
+  border-radius: 50%;
+}
+
+/* Mouth */
+.mouth {
+  width: 70px;
+  height: 16px;
+  background: #0f172a;
+  border-radius: 0 0 35px 35px;
+  position: absolute;
+  bottom: 55px;
+  left: 75px;
+  transition: height 0.1s ease-in-out;
+}
+
+/* Controls */
+.controls {
+  margin-top: 30px;
+  display: flex;
+  gap: 12px;
+}
+
+input {
+  width: 260px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+button {
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: none;
+  background: #38bdf8;
+  color: #0f172a;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #0ea5e9;
+}
+
+
+/* body {
+      background: #0f172a;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 40px;
+    }
+
+    .avatar {
+      width: 200px;
+      height: 200px;
+      background: #1e293b;
+      border-radius: 50%;
+      margin: auto;
+      position: relative;
+    }
+
+    .eyes {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 60px;
+    }
+
+    .eye {
+      width: 20px;
+      height: 20px;
+      background: white;
+      border-radius: 50%;
+    }
+
+    .mouth {
+      width: 80px;
+      height: 20px;
+      background: red;
+      border-radius: 0 0 40px 40px;
+      position: absolute;
+      bottom: 50px;
+      left: 60px;
+      transition: height 0.1s;
+    }
+
+    input {
+      margin-top: 30px;
+      padding: 10px;
+      width: 250px;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin-left: 10px;
+      cursor: pointer;
+    } */
